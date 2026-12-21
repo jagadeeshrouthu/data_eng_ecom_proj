@@ -43,12 +43,11 @@ This project follows three layers of Medallion Architecture:
 ## Project Structure
 
 E-Commerce-Data-Engineering/
-│
-├── setup_catalog.py
-├── 1_dim_bronze.py
-├── 2_dim_silver.py
-├── 3_dim_gold.py
-└── README.md
+|setup_catalog.py
+|1_dim_bronze.py
+|2_dim_silver.py
+|3_dim_gold.py
+|README.md
 
 ## Key Skills 
 - Data Ingestion
